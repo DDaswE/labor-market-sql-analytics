@@ -1,0 +1,6 @@
+.DS_Store
+.idea/
+.codebuddy/
+*.zip
+*.csv~
+.ipynb_checkpoints/
